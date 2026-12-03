@@ -1,0 +1,31 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Runtime user data, uploaded resumes, reports, and local SQLite DB (contains PII)
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+database/*.db
+database/*.db-journal
+database/*.sqlite
+database/*.sqlite3
+*.db
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}About | Career proof AI{% endblock %}
+{% block content %}
+<section class="page-head">
+    <p class="eyebrow">About project</p>
+    <h1>Agentic Career Readiness & Proof-of-Work System</h1>
+    <p>This final internship project combines Python, Flask, Machine Learning logic, Generative AI fallback design, and multiple AI agents.</p>
+</section>
+
+<section class="section about-grid">
+    <article class="dash-panel">
+        <h2>Agent Pipeline</h2>
+        <ul class="simple-list">
+            <li>Resume Parser Agent extracts text, skills, education, projects, and contact details.</li>
+            <li>Skill Gap Agent compares skills with role requirements.</li>
+            <li>Project Evaluation Agent scores project quality.</li>
+            <li>Resume Coach Agent gives resume suggestions and rewrites weak bullets.</li>
+            <li>Interview Agent creates viva questions and simple expected answers.</li>
+            <li>Roadmap Agent builds a 30-day learning plan.</li>
+            <li>Final Passport Agent combines every output into the final report.</li>
+        </ul>
+    </article>
+    <article class="dash-panel">
+        <h2>Technology Stack</h2>
+        <ul class="simple-list">
+            <li>Python and Flask backend</li>
+            <li>SQLite database</li>
+            <li>PDF and DOCX resume parsing</li>
+            <li>Simple ML scoring with optional scikit-learn</li>
+            <li>Gemini API support with template fallback</li>
+            <li>HTML, CSS, and JavaScript dashboard</li>
+        </ul>
+    </article>
+</section>
+
+<section class="section formula-panel">
+    <h2>Final Score Formula</h2>
+    <p>Final Score = Resume ATS 25% + Skill Match 30% + Project Quality 25% + Interview Readiness 20%</p>
+    <div class="level-row">
+        <span>0-40 Not Ready</span>
+        <span>41-60 Basic Ready</span>
+        <span>61-80 Internship Ready</span>
+        <span>81-100 Job Ready</span>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Home | Career Proof AI{% endblock %}
+{% block content %}
+<section class="hero app-hero">
+    <div class="hero-copy">
+        <p class="eyebrow">Career readiness passport</p>
+        <h1>Check internship readiness from a resume in minutes.</h1>
+        <p class="lead">Upload a resume, choose a target role, and get scores, missing skills, project feedback, interview questions, and a 30-day roadmap.</p>
+        <div class="hero-actions">
+            <a class="btn primary" href="{{ url_for('analyze') }}">Analyze Resume</a>
+            <a class="btn secondary" href="{{ url_for('about') }}">Project Details</a>
+        </div>
+    </div>
+    <div class="hero-panel">
+        <div class="passport-preview">
+            <div class="preview-head">
+                <span>Skill Passport</span>
+                <strong>Internship Ready</strong>
+            </div>
+            <div class="mini-score"><span>Resume</span><b>78</b></div>
+            <div class="mini-score"><span>Skill Match</span><b>72</b></div>
+            <div class="mini-score"><span>Projects</span><b>81</b></div>
+            <div class="mini-score"><span>Interview</span><b>69</b></div>
+        </div>
+    </div>
+</section>
+
+<section class="section compact-grid">
+    <article class="info-card">
+        <span class="card-icon">01</span>
+        <h2>Upload</h2>
+        <p>Supports PDF and DOCX resumes with simple text extraction.</p>
+    </article>
+    <article class="info-card">
+        <span class="card-icon">02</span>
+        <h2>Analyze</h2>
+        <p>Multi-agent pipeline checks skills, projects, resume quality, and interviews.</p>
+    </article>
+    <article class="info-card">
+        <span class="card-icon">03</span>
+        <h2>Improve</h2>
+        <p>Download a final Skill Passport report with practical next steps.</p>
+    </article>
+</section>
+
+<section class="section role-strip">
+    <div>
+        <p class="eyebrow">Supported roles</p>
+        <h2>Built for beginner internship paths</h2>
+    </div>
+    <div class="pill-wrap">
+        {% for role in roles %}
+            <span class="pill">{{ role }}</span>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

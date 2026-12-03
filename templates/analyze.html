@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Analyze Resume | Career Proof AI{% endblock %}
+{% block content %}
+<section class="page-head">
+    <p class="eyebrow">Resume analysis</p>
+    <h1>Create a Career Readiness Passport</h1>
+    <p>Upload your resume and select your target internship role.</p>
+</section>
+
+<section class="analyze-layout">
+    <form class="upload-panel" action="{{ url_for('analyze') }}" method="POST" enctype="multipart/form-data">
+        <label for="student_name">Student name</label>
+        <input id="student_name" name="student_name" type="text" placeholder="Optional name override">
+
+        <label for="target_role">Target role</label>
+        <select id="target_role" name="target_role" required>
+            <option value="">Select target role</option>
+            {% for role, profile in roles.items() %}
+                <option value="{{ role }}">{{ role }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="resume">Resume file</label>
+        <div class="file-box">
+            <input id="resume" name="resume" type="file" accept=".pdf,.docx" required>
+            <span id="fileName">PDF or DOCX, up to 8 MB</span>
+        </div>
+
+        <button class="btn primary wide" type="submit">Analyze Resume</button>
+    </form>
+
+    <aside class="tips-panel">
+        <h2>What the system checks</h2>
+        <ul class="check-list">
+            <li>Resume ATS score and missing sections</li>
+            <li>Skill match against selected role</li>
+            <li>Project quality and proof-of-work strength</li>
+            <li>Interview readiness questions and answers</li>
+            <li>Personalized 30-day learning roadmap</li>
+        </ul>
+    </aside>
+</section>
+{% endblock %}

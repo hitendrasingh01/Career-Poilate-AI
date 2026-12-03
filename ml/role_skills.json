@@ -1,0 +1,106 @@
+﻿{
+  "Python Developer Intern": {
+    "summary": "Builds beginner backend scripts, APIs, and small web apps using Python.",
+    "required_skills": ["Python", "OOP", "Git", "Flask", "SQL", "APIs", "Debugging"],
+    "nice_to_have": ["Django", "REST API", "Deployment", "Unit Testing"],
+    "starter_projects": ["Task Manager API", "Student Attendance Dashboard", "Expense Tracker with SQLite"]
+  },
+
+  "Data Analyst Intern": {
+    "summary": "Cleans, analyzes, and visualizes data to create useful reports.",
+    "required_skills": ["Python", "Pandas", "NumPy", "Excel", "SQL", "Matplotlib", "Data Cleaning"],
+    "nice_to_have": ["Seaborn", "Power BI", "Tableau", "Statistics"],
+    "starter_projects": ["Sales Analysis Dashboard", "Student Performance Analysis", "Movie Dataset Visualization"]
+  },
+
+  "Machine Learning Intern": {
+    "summary": "Builds basic machine learning models and evaluates their performance.",
+    "required_skills": ["Python", "Pandas", "NumPy", "Scikit-learn", "ML Algorithms", "Model Evaluation", "Data Preprocessing"],
+    "nice_to_have": ["Feature Engineering", "Seaborn", "Matplotlib", "Deployment"],
+    "starter_projects": ["House Price Prediction", "Customer Churn Prediction", "Resume Screening Classifier"]
+  },
+
+  "AI Intern": {
+    "summary": "Creates AI-powered applications using LLMs and prompt engineering.",
+    "required_skills": ["Python", "Generative AI", "Prompt Engineering", "APIs", "NLP", "LLMs", "Git"],
+    "nice_to_have": ["LangChain", "Vector Databases", "Streamlit", "Flask"],
+    "starter_projects": ["AI Chatbot", "Resume Feedback Assistant", "Document QA Bot"]
+  },
+
+  "Web Developer Intern": {
+    "summary": "Develops responsive websites and full-stack web applications.",
+    "required_skills": ["HTML", "CSS", "JavaScript", "Bootstrap", "Git", "SQL", "APIs"],
+    "nice_to_have": ["React", "Node.js", "Flask", "Responsive Design"],
+    "starter_projects": ["Portfolio Website", "Job Tracker", "College Event Registration System"]
+  },
+
+  "Data Scientist Intern": {
+    "summary": "Extracts insights from data using statistics and machine learning.",
+    "required_skills": ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL", "Statistics", "Data Visualization"],
+    "nice_to_have": ["Deep Learning", "TensorFlow", "Power BI", "AWS"],
+    "starter_projects": ["Credit Risk Prediction", "Sales Forecasting", "Healthcare Data Analysis"]
+  },
+
+  "Frontend Developer Intern": {
+    "summary": "Creates attractive and responsive user interfaces for web applications.",
+    "required_skills": ["HTML", "CSS", "JavaScript", "Bootstrap", "Git", "Responsive Design", "DOM"],
+    "nice_to_have": ["React", "Tailwind CSS", "Next.js", "Redux"],
+    "starter_projects": ["Netflix Clone", "Weather App", "Personal Portfolio"]
+  },
+
+  "Backend Developer Intern": {
+    "summary": "Builds secure server-side applications and REST APIs.",
+    "required_skills": ["Python", "Flask", "SQL", "REST APIs", "Git", "Authentication", "Database Design"],
+    "nice_to_have": ["Django", "Docker", "Redis", "MongoDB"],
+    "starter_projects": ["Authentication API", "Library Management API", "E-commerce Backend"]
+  },
+
+  "Full Stack Developer Intern": {
+    "summary": "Develops complete web applications including frontend and backend.",
+    "required_skills": ["HTML", "CSS", "JavaScript", "Python", "Flask", "SQL", "Git"],
+    "nice_to_have": ["React", "Docker", "AWS", "MongoDB"],
+    "starter_projects": ["E-commerce Website", "Learning Management System", "Blog Platform"]
+  },
+
+  "DevOps Engineer Intern": {
+    "summary": "Automates deployment, testing, and infrastructure management.",
+    "required_skills": ["Linux", "Git", "Docker", "CI/CD", "Shell Scripting", "Networking", "Cloud Basics"],
+    "nice_to_have": ["Kubernetes", "AWS", "Terraform", "Jenkins"],
+    "starter_projects": ["Dockerized Flask App", "CI/CD Pipeline", "Server Monitoring Dashboard"]
+  },
+
+  "Cloud Engineer Intern": {
+    "summary": "Deploys and manages applications on cloud platforms.",
+    "required_skills": ["AWS", "Linux", "Networking", "Docker", "Cloud Storage", "IAM", "Git"],
+    "nice_to_have": ["Terraform", "Azure", "GCP", "Kubernetes"],
+    "starter_projects": ["Static Website on AWS", "Cloud File Storage", "Virtual Server Deployment"]
+  },
+
+  "Cyber Security Intern": {
+    "summary": "Identifies security vulnerabilities and protects computer systems.",
+    "required_skills": ["Networking", "Linux", "Python", "Cryptography Basics", "Web Security", "OWASP", "Git"],
+    "nice_to_have": ["Ethical Hacking", "Burp Suite", "Metasploit", "Wireshark"],
+    "starter_projects": ["Password Strength Checker", "Port Scanner", "Network Security Analyzer"]
+  },
+
+  "Android Developer Intern": {
+    "summary": "Builds Android applications using modern development tools.",
+    "required_skills": ["Java", "Kotlin", "Android Studio", "XML", "Git", "SQLite", "REST APIs"],
+    "nice_to_have": ["Firebase", "Jetpack Compose", "MVVM", "Room Database"],
+    "starter_projects": ["Notes App", "Expense Tracker", "Weather Application"]
+  },
+
+  "UI/UX Designer Intern": {
+    "summary": "Designs intuitive user interfaces and engaging user experiences.",
+    "required_skills": ["Figma", "Wireframing", "Prototyping", "Design Principles", "Typography", "Color Theory", "User Research"],
+    "nice_to_have": ["Adobe XD", "Illustrator", "Interaction Design", "Accessibility"],
+    "starter_projects": ["Mobile App Prototype", "Website Redesign", "Dashboard UI"]
+  },
+
+  "Business Analyst Intern": {
+    "summary": "Analyzes business requirements and transforms data into actionable insights.",
+    "required_skills": ["Excel", "SQL", "Power BI", "Communication", "Requirement Gathering", "Data Analysis", "Documentation"],
+    "nice_to_have": ["Tableau", "Python", "Agile", "Jira"],
+    "starter_projects": ["Sales Dashboard", "Business KPI Report", "Customer Analysis"]
+  }
+}

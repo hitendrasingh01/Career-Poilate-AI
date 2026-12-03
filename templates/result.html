@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% block title %}Result Dashboard | Career Proof AI{% endblock %}
+{% block content %}
+<section class="result-hero">
+    <div>
+        <p class="eyebrow">Final passport</p>
+        <h1>{{ passport.student_summary.name }}</h1>
+        <p>{{ passport.target_role }} | ML prediction: {{ passport.ml_predicted_level }}</p>
+    </div>
+    <div class="final-score">
+        <span>{{ passport.scores.final_readiness }}</span>
+        <strong>{{ passport.readiness_level }}</strong>
+    </div>
+</section>
+
+<section class="score-grid">
+    {% set score_items = [
+        ('Resume ATS', passport.scores.resume_ats),
+        ('Skill Match', passport.scores.skill_match),
+        ('Project Quality', passport.scores.project_quality),
+        ('Interview Ready', passport.scores.interview_readiness)
+    ] %}
+    {% for label, value in score_items %}
+        <article class="score-card">
+            <div class="score-top"><span>{{ label }}</span><strong>{{ value }}%</strong></div>
+            <div class="progress"><span data-score="{{ value }}" style="width: {{ value }}%"></span></div>
+        </article>
+    {% endfor %}
+</section>
+
+<section class="dashboard-grid">
+    <article class="dash-panel">
+        <h2>Extracted Skills</h2>
+        <div class="pill-wrap left">
+            {% for skill in passport.extracted_skills %}
+                <span class="pill success">{{ skill }}</span>
+            {% else %}
+                <span class="empty-text">No clear skills found.</span>
+            {% endfor %}
+        </div>
+    </article>
+
+    <article class="dash-panel">
+        <h2>Missing Skills</h2>
+        <div class="pill-wrap left">
+            {% for skill in passport.missing_skills %}
+                <span class="pill warning">{{ skill }}</span>
+            {% else %}
+                <span class="empty-text">No critical missing skills found.</span>
+            {% endfor %}
+        </div>
+    </article>
+
+    <article class="dash-panel">
+        <h2>Strengths</h2>
+        <ul class="simple-list">
+            {% for item in passport.strengths %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+    </article>
+
+    <article class="dash-panel">
+        <h2>Weaknesses</h2>
+        <ul class="simple-list">
+            {% for item in passport.weaknesses %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+    </article>
+</section>
+
+<section class="section two-col">
+    <article class="dash-panel wide-panel">
+        <h2>Resume Suggestions</h2>
+        <ul class="simple-list">
+            {% for item in passport.resume_suggestions %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+        <h3>Bullet Rewrite Example</h3>
+        {% for rewrite in passport.resume_rewrites %}
+            <div class="rewrite-box">
+                <p><strong>Before:</strong> {{ rewrite.before }}</p>
+                <p><strong>After:</strong> {{ rewrite.after }}</p>
+            </div>
+        {% endfor %}
+    </article>
+
+    <article class="dash-panel wide-panel">
+        <h2>Project Feedback</h2>
+        <p class="large-number">{{ passport.project_feedback.score }}%</p>
+        <ul class="simple-list">
+            {% for item in passport.project_feedback.suggestions %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+    </article>
+</section>
+
+<section class="section">
+    <div class="section-title-row">
+        <h2>Interview Questions</h2>
+        <a class="btn secondary" href="{{ url_for('download_report', analysis_id=analysis_id) }}">Download Report</a>
+    </div>
+    <div class="question-list">
+        {% for item in passport.interview_questions %}
+            <details class="question-card">
+                <summary>{{ item.question }}</summary>
+                <p>{{ item.answer }}</p>
+            </details>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="section">
+    <h2>30-Day Roadmap</h2>
+    <div class="roadmap-grid">
+        {% for day in passport.roadmap.days %}
+            <article class="roadmap-card">
+                <span>Day {{ day.day }}</span>
+                <strong>{{ day.focus }}</strong>
+                <p>{{ day.task }}</p>
+                <small>{{ day.outcome }}</small>
+            </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
